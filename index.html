@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karan Digital Services</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f8fafc;
+      color: #1e293b;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h2 { color: #38bdf8; }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 15px;
+    }
+
+    nav a:hover { color: #38bdf8; }
+
+    .hero {
+      min-height: 500px;
+      padding: 100px 8%;
+      background: linear-gradient(120deg, #0f172a, #1e3a8a);
+      color: white;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-content { max-width: 650px; }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      line-height: 1.7;
+      margin-bottom: 30px;
+      color: #dbeafe;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #38bdf8;
+      color: #0f172a;
+      padding: 13px 25px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section { padding: 75px 8%; }
+
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    .about {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+      line-height: 1.8;
+      color: #475569;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .service-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid #e2e8f0;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  border-color: #38bdf8;
+}
+    .service-card h3 {
+      margin: 15px 0;
+      color: #1e3a8a;
+    }
+
+    .service-card p {
+      color: #64748b;
+      line-height: 1.6;
+    }
+
+    .icon { font-size: 35px; }
+
+    .why {
+  background: linear-gradient(120deg, #eaf4ff, #dbeafe);
+  text-align: center;
+  line-height: 2;
+  border-radius: 15px;
+}
+
+.why p {
+  font-size: 17px;
+  color: #334155;
+  margin: 8px 0;
+  font-weight: 500;
+}
+
+    .contact {
+  text-align: center;
+  background: #f1f5f9;
+  border-radius: 15px;
+}
+
+.contact p {
+  margin: 15px 0 25px;
+  color: #475569;
+  font-size: 17px;
+}
+
+.contact .btn {
+  transition: 0.3s ease;
+}
+
+.contact .btn:hover {
+  background: #0f172a;
+  color: white;
+  transform: translateY(-3px);
+}
+
+    footer {
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 22px;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      nav a { margin: 0; }
+
+      .hero {
+        padding: 75px 8%;
+        min-height: 400px;
+      }
+
+      .hero h1 { font-size: 36px; }
+      section { padding: 55px 8%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>Karan Digital Services</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>We Build Digital Solutions That Grow Your Business.</h1>
+      <p>
+        We help businesses build a strong online presence through
+        modern websites, portfolio designs and digital services.
+      </p>
+      <a href="#contact" class="btn">Get Started</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Us</h2>
+    <p class="about">
+      Karan Digital Services provides affordable digital solutions
+      for individuals and small businesses. Our goal is to create
+      clean, responsive and user-friendly digital experiences.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="services">
+      <div class="service-card">
+        <div class="icon">💻</div>
+        <h3>Website Development</h3>
+        <p>Modern, responsive websites for businesses and startups.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">📊</div>
+        <h3>Excel & Data Management</h3>
+        <p>Organized spreadsheets, data cleaning and reports.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">🎨</div>
+        <h3>PPT Design</h3>
+        <p>Professional and attractive presentation designs.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="icon">🌐</div>
+        <h3>Portfolio Websites</h3>
+        <p>Personal portfolio websites to showcase your skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <h2 class="section-title">Why Choose Us?</h2>
+    <p>✔ Affordable digital solutions</p>
+    <p>✔ Mobile-friendly website designs</p>
+    <p>✔ Clear communication</p>
+    <p>✔ Focus on customer satisfaction</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">Let's Work Together</h2>
+    <p>Have a project in mind? Contact us today.</p>
+
+    <!-- Replace YOURNUMBER with your WhatsApp number including country code -->
+    <a class="btn"
+       href="https://wa.me/919849167876"
+       target="_blank">
+       Contact on WhatsApp
+    </a>
+
+    <p>Email: karanrathod272727@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Karan Digital Services. Created by Karan.</p>
+  </footer>
+
+</body>
+</html>
